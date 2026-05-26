@@ -1,0 +1,36 @@
+# ─── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Distribution / packaging ──────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# ─── Virtual environments ──────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── IDE / Editor ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── pms local config (contains tokens — never commit) ─
+.pms.json
+~/.pms.json
+*.pms.json
+
+# ─── Environment files ─────────────────────────────────
+.env
+.env.*
